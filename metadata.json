@@ -1,0 +1,8 @@
+{
+  "name": "SHAKAR — Personal Portfolio",
+  "description": "Personal brand and digital portfolio of Shakar — multi-discipline builder crafting digital products, business systems, and AI-enabled solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
